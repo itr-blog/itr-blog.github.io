@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="44 16 912 338" font-family="Times New Roman" role="img" aria-label="One iteration of Iterative Teacher Rewrites">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0.5 L9 5 L0 9.5 Z" fill="#2f2f2f"/></marker></defs>
+<rect x="238" y="28" width="670" height="70" fill="none" stroke="#aab1ba" stroke-width="1.2" stroke-dasharray="6 5" rx="12"/>
+<text x="920" y="71" font-size="20" fill="#2f2f2f"><tspan font-style="italic">D</tspan><tspan dy="5" font-size="13" font-style="italic">k</tspan></text>
+<rect x="238" y="270" width="670" height="70" fill="none" stroke="#aab1ba" stroke-width="1.2" stroke-dasharray="6 5" rx="12"/>
+<text x="920" y="313" font-size="20" fill="#2f2f2f"><tspan font-style="italic">D</tspan><tspan dy="5" font-size="13" font-style="italic">k</tspan></text>
+<path d="M922,295 q3,-4 6,-1 t6,-1" fill="none" stroke="#2f2f2f" stroke-width="1.2"/>
+<rect x="250" y="40" width="46" height="46" fill="#f0f1f2" rx="6" stroke="#2f2f2f" stroke-width="1.2"/>
+<text x="273" y="72" font-size="24" font-style="italic" fill="#2f2f2f" text-anchor="middle">o</text>
+<rect x="306" y="40" width="46" height="46" fill="#d5e4ef" rx="6" stroke="#2f2f2f" stroke-width="1.2"/>
+<text x="329" y="72" font-size="24" font-style="italic" fill="#2f2f2f" text-anchor="middle">a</text>
+<line x1="301" y1="104" x2="301" y2="138" stroke="#2f2f2f" stroke-width="1.4" marker-end="url(#arr)"/>
+<line x1="301" y1="212" x2="301" y2="262" stroke="#2f2f2f" stroke-width="1.4" marker-end="url(#arr)"/>
+<text x="312" y="244" font-size="18" fill="#2f2f2f"><tspan font-style="italic">A</tspan> = 0</text>
+<rect x="250" y="282" width="102" height="46" fill="none" rx="7" stroke="#8b9199" stroke-width="1.2" stroke-dasharray="4 4"/>
+<text x="301" y="313" font-size="24" fill="#8b9199" text-anchor="middle">&#215;</text>
+<rect x="386" y="40" width="46" height="46" fill="#f0f1f2" rx="6" stroke="#2f2f2f" stroke-width="1.2"/>
+<text x="409" y="72" font-size="24" font-style="italic" fill="#2f2f2f" text-anchor="middle">o</text>
+<rect x="442" y="40" width="46" height="46" fill="#d5e4ef" rx="6" stroke="#2f2f2f" stroke-width="1.2"/>
+<text x="465" y="72" font-size="24" font-style="italic" fill="#2f2f2f" text-anchor="middle">a</text>
+<line x1="437" y1="104" x2="437" y2="138" stroke="#2f2f2f" stroke-width="1.4" marker-end="url(#arr)"/>
+<line x1="437" y1="212" x2="437" y2="262" stroke="#2f2f2f" stroke-width="1.4" marker-end="url(#arr)"/>
+<text x="448" y="244" font-size="18" fill="#2f2f2f"><tspan font-style="italic">A</tspan> = +1</text>
+<rect x="386" y="282" width="102" height="46" fill="#d5e4ef" rx="7" stroke="#2f2f2f" stroke-width="1.2"/>
+<text x="437" y="314" font-size="24" font-style="italic" fill="#2f2f2f" text-anchor="middle">a</text>
+<rect x="522" y="40" width="46" height="46" fill="#f0f1f2" rx="6" stroke="#2f2f2f" stroke-width="1.2"/>
+<text x="545" y="72" font-size="24" font-style="italic" fill="#2f2f2f" text-anchor="middle">o</text>
+<rect x="578" y="40" width="46" height="46" fill="#d5e4ef" rx="6" stroke="#2f2f2f" stroke-width="1.2"/>
+<text x="601" y="72" font-size="24" font-style="italic" fill="#2f2f2f" text-anchor="middle">a</text>
+<line x1="573" y1="104" x2="573" y2="138" stroke="#2f2f2f" stroke-width="1.4" marker-end="url(#arr)"/>
+<line x1="573" y1="212" x2="573" y2="262" stroke="#2f2f2f" stroke-width="1.4" marker-end="url(#arr)"/>
+<text x="584" y="244" font-size="18" fill="#2f2f2f"><tspan font-style="italic">A</tspan> = &#8722;1</text>
+<rect x="522" y="282" width="102" height="46" fill="#8fb4d6" rx="7" stroke="#2f2f2f" stroke-width="1.2"/>
+<text x="573" y="314" font-size="24" font-style="italic" fill="#2f2f2f" text-anchor="middle">&#227;</text>
+<rect x="658" y="40" width="46" height="46" fill="#f0f1f2" rx="6" stroke="#2f2f2f" stroke-width="1.2"/>
+<text x="681" y="72" font-size="24" font-style="italic" fill="#2f2f2f" text-anchor="middle">o</text>
+<rect x="714" y="40" width="46" height="46" fill="#d5e4ef" rx="6" stroke="#2f2f2f" stroke-width="1.2"/>
+<text x="737" y="72" font-size="24" font-style="italic" fill="#2f2f2f" text-anchor="middle">a</text>
+<line x1="709" y1="104" x2="709" y2="138" stroke="#2f2f2f" stroke-width="1.4" marker-end="url(#arr)"/>
+<line x1="709" y1="212" x2="709" y2="262" stroke="#2f2f2f" stroke-width="1.4" marker-end="url(#arr)"/>
+<text x="720" y="244" font-size="18" fill="#2f2f2f"><tspan font-style="italic">A</tspan> = 0</text>
+<rect x="658" y="282" width="102" height="46" fill="none" rx="7" stroke="#8b9199" stroke-width="1.2" stroke-dasharray="4 4"/>
+<text x="709" y="313" font-size="24" fill="#8b9199" text-anchor="middle">&#215;</text>
+<rect x="794" y="40" width="46" height="46" fill="#f0f1f2" rx="6" stroke="#2f2f2f" stroke-width="1.2"/>
+<text x="817" y="72" font-size="24" font-style="italic" fill="#2f2f2f" text-anchor="middle">o</text>
+<rect x="850" y="40" width="46" height="46" fill="#d5e4ef" rx="6" stroke="#2f2f2f" stroke-width="1.2"/>
+<text x="873" y="72" font-size="24" font-style="italic" fill="#2f2f2f" text-anchor="middle">a</text>
+<line x1="845" y1="104" x2="845" y2="138" stroke="#2f2f2f" stroke-width="1.4" marker-end="url(#arr)"/>
+<line x1="845" y1="212" x2="845" y2="262" stroke="#2f2f2f" stroke-width="1.4" marker-end="url(#arr)"/>
+<text x="856" y="244" font-size="18" fill="#2f2f2f"><tspan font-style="italic">A</tspan> = +1</text>
+<rect x="794" y="282" width="102" height="46" fill="#d5e4ef" rx="7" stroke="#2f2f2f" stroke-width="1.2"/>
+<text x="845" y="314" font-size="24" font-style="italic" fill="#2f2f2f" text-anchor="middle">a</text>
+<rect x="242" y="146" width="662" height="60" fill="#f0f1f2" rx="10" stroke="#2f2f2f" stroke-width="1.2"/>
+<text x="573" y="183" font-size="20" fill="#2f2f2f" text-anchor="middle">Teacher</text>
+<rect x="56" y="40" width="132" height="46" fill="#d5e4ef" rx="7" stroke="#2f2f2f" stroke-width="1.2"/>
+<text x="122" y="70" font-size="19" fill="#2f2f2f" text-anchor="middle">Student <tspan font-style="italic">&#960;</tspan><tspan dy="5" font-size="13" font-style="italic">k</tspan></text>
+<rect x="56" y="282" width="132" height="46" fill="#d5e4ef" rx="7" stroke="#2f2f2f" stroke-width="1.2"/>
+<text x="122" y="312" font-size="19" fill="#2f2f2f" text-anchor="middle">Student <tspan font-style="italic">&#960;</tspan><tspan dy="5" font-size="13" font-style="italic">k+1</tspan></text>
+<line x1="192" y1="63" x2="232" y2="63" stroke="#2f2f2f" stroke-width="1.4" marker-end="url(#arr)"/>
+<line x1="234" y1="305" x2="196" y2="305" stroke="#2f2f2f" stroke-width="1.4" marker-end="url(#arr)"/>
+<line x1="122" y1="90" x2="122" y2="274" stroke="#2f2f2f" stroke-width="1.4" marker-end="url(#arr)"/>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" font-family="Charter, 'Bitstream Charter', Georgia, serif" font-size="19" role="img" aria-label="Success after each round of ITR">
+<path d="M204 16V232H444" fill="none" stroke="#2f2f2f" stroke-width="1.4"/>
+<path d="M198 232.0H204" stroke="#2f2f2f" stroke-width="1.4"/><text x="194" y="238.5" text-anchor="end" fill="#2f2f2f">0</text>
+<path d="M198 178.0H204" stroke="#2f2f2f" stroke-width="1.4"/><text x="194" y="184.5" text-anchor="end" fill="#2f2f2f">25</text>
+<path d="M198 124.0H204" stroke="#2f2f2f" stroke-width="1.4"/><text x="194" y="130.5" text-anchor="end" fill="#2f2f2f">50</text>
+<path d="M198 70.0H204" stroke="#2f2f2f" stroke-width="1.4"/><text x="194" y="76.5" text-anchor="end" fill="#2f2f2f">75</text>
+<path d="M198 16.0H204" stroke="#2f2f2f" stroke-width="1.4"/><text x="194" y="22.5" text-anchor="end" fill="#2f2f2f">100%</text>
+<path d="M220.0 232v6" stroke="#2f2f2f" stroke-width="1.4"/><text x="220.0" y="258" text-anchor="middle" fill="#2f2f2f">Base</text>
+<path d="M328.0 232v6" stroke="#2f2f2f" stroke-width="1.4"/><text x="328.0" y="258" text-anchor="middle" fill="#2f2f2f">1</text>
+<path d="M436.0 232v6" stroke="#2f2f2f" stroke-width="1.4"/><text x="436.0" y="258" text-anchor="middle" fill="#2f2f2f">2</text>
+<text x="324.0" y="292" text-anchor="middle" fill="#2f2f2f">Rounds of ITR</text>
+<polyline points="220.0,35.4 328.0,22.5 436.0,23.9" fill="none" stroke="#9aa0a6" stroke-width="2.8" stroke-linejoin="round" stroke-dasharray="7 6"/>
+<path d="M220.0 31.4V39.5M216.0 31.4h8M216.0 39.5h8" stroke="#9aa0a6" stroke-width="1.5" fill="none"/>
+<circle cx="220.0" cy="35.4" r="4.4" fill="#9aa0a6"/>
+<path d="M328.0 19.8V25.2M324.0 19.8h8M324.0 25.2h8" stroke="#9aa0a6" stroke-width="1.5" fill="none"/>
+<circle cx="328.0" cy="22.5" r="4.4" fill="#9aa0a6"/>
+<path d="M436.0 20.8V27.1M432.0 20.8h8M432.0 27.1h8" stroke="#9aa0a6" stroke-width="1.5" fill="none"/>
+<circle cx="436.0" cy="23.9" r="4.4" fill="#9aa0a6"/>
+<text x="449.0" y="20.4" fill="#9aa0a6">Task progress</text>
+<polyline points="220.0,76.5 328.0,35.4 436.0,35.4" fill="none" stroke="#2f2f2f" stroke-width="2.8" stroke-linejoin="round"/>
+<path d="M220.0 66.7V86.2M216.0 66.7h8M216.0 86.2h8" stroke="#2f2f2f" stroke-width="1.5" fill="none"/>
+<circle cx="220.0" cy="76.5" r="5" fill="#2f2f2f"/>
+<path d="M328.0 29.2V41.7M324.0 29.2h8M324.0 41.7h8" stroke="#2f2f2f" stroke-width="1.5" fill="none"/>
+<circle cx="328.0" cy="35.4" r="5" fill="#2f2f2f"/>
+<path d="M436.0 29.2V41.7M432.0 29.2h8M432.0 41.7h8" stroke="#2f2f2f" stroke-width="1.5" fill="none"/>
+<circle cx="436.0" cy="35.4" r="5" fill="#2f2f2f"/>
+<text x="449.0" y="51.9" fill="#2f2f2f">Strict success</text>
+</svg>
